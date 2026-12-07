@@ -1,0 +1,39 @@
+.save-panel {
+  min-width: 260px;
+  padding: 16px;
+  background: #ffffff;
+  border: 1px solid #d1d5db;
+  border-radius: 12px;
+  text-align: left;
+}
+
+.save-panel p {
+  margin: 4px 0;
+}
+
+.save-panel__btn {
+  margin-top: 12px;
+  padding: 8px 16px;
+  border: none;
+  border-radius: 8px;
+  background: #1f2937;
+  color: #ffffff;
+  cursor: pointer;
+}
+
+.save-panel__btn:hover:not(:disabled) {
+  background: #374151;
+}
+
+.save-panel__btn:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.save-panel__ok {
+  color: #15803d;
+}
+
+.save-panel__error {
+  color: #b91c1c;
+}

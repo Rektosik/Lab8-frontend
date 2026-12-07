@@ -1,0 +1,50 @@
+.traffic-lights {
+  display: inline-flex;
+  gap: 12px;
+  padding: 16px;
+  background: #1f2937;
+  border-radius: 16px;
+}
+
+.traffic-lights--vertical {
+  flex-direction: column;
+}
+
+.traffic-lights--horizontal {
+  flex-direction: row;
+}
+
+.light {
+  width: 64px;
+  height: 64px;
+  padding: 0;
+  border-radius: 50%;
+  border: 3px solid #000;
+  background: var(--lamp);
+  opacity: 0.3;
+  transform: scale(0.92);
+  cursor: pointer;
+  transition: opacity 0.4s ease, transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.light--active {
+  opacity: 1;
+  transform: scale(1);
+  box-shadow: 0 0 24px var(--lamp);
+}
+
+.light:disabled {
+  cursor: default;
+}
+
+.light--red {
+  --lamp: #ef4444;
+}
+
+.light--yellow {
+  --lamp: #facc15;
+}
+
+.light--green {
+  --lamp: #22c55e;
+}

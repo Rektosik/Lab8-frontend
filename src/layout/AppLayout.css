@@ -1,0 +1,56 @@
+.app-layout {
+  max-width: 700px;
+  margin: 0 auto;
+  padding: 0 24px 24px;
+}
+
+.app-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+  padding: 16px 0;
+  border-bottom: 1px solid #d1d5db;
+}
+
+.app-header__title {
+  font-size: 1.25rem;
+}
+
+.app-nav {
+  display: flex;
+  gap: 8px;
+}
+
+.app-nav__link {
+  padding: 6px 14px;
+  border-radius: 8px;
+  color: #111827;
+  text-decoration: none;
+}
+
+.app-nav__link:hover {
+  background: #e5e7eb;
+}
+
+.app-nav__link--active {
+  background: #1f2937;
+  color: #ffffff;
+}
+
+.app-nav__link--active:hover {
+  background: #1f2937;
+}
+
+.app-main {
+  padding-top: 24px;
+  text-align: center;
+}
+
+.page {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 24px;
+}

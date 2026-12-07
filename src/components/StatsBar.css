@@ -1,0 +1,17 @@
+.stats-bar {
+  min-width: 260px;
+  padding: 16px;
+  background: #ffffff;
+  border: 1px solid #d1d5db;
+  border-radius: 12px;
+  text-align: left;
+}
+
+.stats-bar__list {
+  margin: 0 0 12px;
+  padding-left: 20px;
+}
+
+.stats-bar p {
+  margin: 4px 0;
+} 

@@ -1,0 +1,36 @@
+.status-message {
+  padding: 16px;
+  border-radius: 12px;
+  border: 1px solid #d1d5db;
+  background: #ffffff;
+}
+
+.status-message--error {
+  border-color: #ef4444;
+  background: #fef2f2;
+}
+
+.status-message__text {
+  margin: 0;
+  font-weight: 600;
+}
+
+.status-message__details {
+  margin: 8px 0 0;
+  font-size: 0.9rem;
+  color: #6b7280;
+}
+
+.status-message__btn {
+  margin-top: 12px;
+  padding: 8px 16px;
+  border: none;
+  border-radius: 8px;
+  background: #1f2937;
+  color: #ffffff;
+  cursor: pointer;
+}
+
+.status-message__btn:hover {
+  background: #374151;
+}
